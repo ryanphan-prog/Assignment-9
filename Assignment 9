@@ -1,0 +1,55 @@
+// Replace YourName and YI before submitting
+
+class Rectangle_YI {
+
+    // STEP 1
+    double width = 1;
+    double height = 1;
+
+    // STEP 2
+    Rectangle_YI() {
+    }
+
+    // STEP 3
+    Rectangle_YI(double width, double height) {
+        this.width = width;
+        this.height = height;
+    }
+
+    // STEP 4
+    double getArea() {
+        return width * height;
+    }
+
+    // STEP 5
+    double getPerimeter() {
+        return 2 * (width + height);
+    }
+}
+
+public class YourName_Chapter9_Assignment1 {
+
+    public static void main(String[] args) {
+
+        // STEP 6
+        Rectangle_YI r1 = new Rectangle_YI(4, 40);
+
+        // STEP 7
+        System.out.println("Rectangle 1");
+        System.out.println("Width: " + r1.width);
+        System.out.println("Height: " + r1.height);
+        System.out.println("Area: " + r1.getArea());
+        System.out.println("Perimeter: " + r1.getPerimeter());
+        System.out.println();
+
+        // STEP 8
+        Rectangle_YI r2 = new Rectangle_YI(3.5, 35.9);
+
+        // STEP 9
+        System.out.println("Rectangle 2");
+        System.out.println("Width: " + r2.width);
+        System.out.println("Height: " + r2.height);
+        System.out.println("Area: " + r2.getArea());
+        System.out.println("Perimeter: " + r2.getPerimeter());
+    }
+}
